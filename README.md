@@ -1,4 +1,4 @@
-# Soulweaver 0.5.0.0
+# Soulweaver 0.5.1.0
 
 Soulweaver links Final Fantasy XIV and Blender: send characters, mounts, the camera and world objects to Blender in
 one click, and pose and animate them live, in GPose and outside it. **Soulweaver Studio** is its Blender add-on.
@@ -8,7 +8,7 @@ one click, and pose and animate them live, in GPose and outside it. **Soulweaver
 ## Install (about two minutes)
 
 1. In game, open Dalamud settings > **Experimental** > **Custom Plugin Repositories** and add:
-   `https://raw.githubusercontent.com/MekuMaki/Soulweaver/main/repo.json`
+   `https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/repo.json`
    Tick the box, then **Save**.
 2. In the plugin installer, install **Soulweaver**.
 3. Type `/soulweaver` in game. The first time you send something, Soulweaver finds Blender (5.2 or newer) and offers to
