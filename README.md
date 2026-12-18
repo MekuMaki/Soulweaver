@@ -23,8 +23,8 @@ then pose and animate them live, in GPose and outside it.<br>
 
 </div>
 
-> [!WARNING]
-> Soulweaver is still in development. Please don't share the link around yet.
+> [!NOTE]
+> Soulweaver is still in development and not finished yet: expect rough edges, and report anything odd in the Discord.
 
 ---
 
