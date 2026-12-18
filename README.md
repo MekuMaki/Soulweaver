@@ -10,7 +10,7 @@ then pose and animate them live, in GPose and outside it.<br>
 
 <br>
 
-![Version](https://img.shields.io/badge/version-0.5.23.0-8a5cf6?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-0.5.24.0-8a5cf6?style=for-the-badge)
 ![Blender](https://img.shields.io/badge/Blender-5.2%2B-e87d0d?style=for-the-badge&logo=blender&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge)
 
@@ -108,6 +108,8 @@ Updates come through Dalamud like any other plugin. Soulweaver Studio updates it
 
 ### 🦴 Rigs
 - **Rig templates**, with **Mekrig** for every race built in.
+- **Pick your default rig template** in the preferences, and every character arrives in Blender already rigged and
+  ready to animate.
 - An opt-in **Mekrig V12 upgrade** for characters rigged with MekTools.
 - **IK / FK switches** for every limb, snapping, and Bake IK / FK buttons.
 - Hair controls, skirts that follow the legs, eye trackers per race, and control shapes that fit every race.
@@ -118,6 +120,7 @@ Updates come through Dalamud like any other plugin. Soulweaver Studio updates it
 - Browse the game's emotes and **capture any animation by playing it on you**: modded ones too, with faces, racial
   offsets and loops kept.
 - Captured animations go into the **Soulweaver Library** as assets, tagged with race and gender.
+- **No retargeting**: animations recorded from the game go straight onto the animation rig you chose, ready to edit.
 - **Drop an animation onto a character**, or apply it by bone group.
 - An accuracy check compares captures against the live game.
 
@@ -148,16 +151,6 @@ Soulweaver is built in phases. Each phase is finished and tested before the next
 | **3** | The exporter | Soulweaver's own exporter, baked PBR textures, the new shader setup, and the game's environment, sun and lights in Blender. |
 | **4** | Rigs and animation | Rig templates, weapons that follow your character, and the animation library (capture any animation, modded ones too). |
 | **5** | Extras | The big extras, each a project of its own: see the [Phase 5 to-do](#-phase-5-to-do) below. |
-
-### Current progress
-
-| Phase | Progress | Status |
-| :---: | --- | :---: |
-| **1** | `██████████` 100% | ✅ Done |
-| **2** | `██████████` 100% | ✅ Done |
-| **3** | `██████████` 100% | ✅ Done |
-| **4** | `██████████` 100% | ✅ Done |
-| **5** | `█░░░░░░░░░` VFX under way | 🔨 **In progress** |
 
 ---
 
@@ -245,6 +238,14 @@ Phase 5 is split into separate projects, since each one needs a lot of work on i
 
 - [ ] A move / rotate / scale gizmo in GPose
 - [ ] Spawn items, with preview pictures
+
+</details>
+
+<details>
+<summary><b>🕺 Motion capture retargeting</b> &nbsp;·&nbsp; ⏳ Planned</summary>
+
+- [ ] Retargeting that works between different motion capture systems
+- [ ] New systems added on request: ask in the Discord
 
 </details>
 
