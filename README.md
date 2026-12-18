@@ -1,4 +1,4 @@
-# Soulweaver 0.5.16.0
+# Soulweaver 0.5.17.0
 
 Soulweaver links Final Fantasy XIV and Blender: send characters, mounts, the camera and world objects to Blender in
 one click, and pose and animate them live, in GPose and outside it. **Soulweaver Studio** is its Blender add-on.
