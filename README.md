@@ -10,6 +10,10 @@ then pose and animate them live, in GPose and outside it.<br>
 
 <br>
 
+<img src="images/soulweaver-in-blender.webp" alt="A character sent from Final Fantasy XIV, posed and lit in Blender with Soulweaver" width="900">
+
+<br>
+
 ![Version](https://img.shields.io/badge/version-0.5.35.0-8a5cf6?style=for-the-badge)
 ![Blender](https://img.shields.io/badge/Blender-5.2%2B-e87d0d?style=for-the-badge&logo=blender&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge)
@@ -23,8 +27,8 @@ then pose and animate them live, in GPose and outside it.<br>
 
 </div>
 
-> [!WARNING]
-> Soulweaver is still in development. Please don't share the link around yet.
+> [!NOTE]
+> Soulweaver is still in development and not finished yet: expect rough edges, and report anything odd in the Discord.
 
 ---
 
