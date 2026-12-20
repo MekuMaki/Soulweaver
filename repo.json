@@ -1,35 +1,30 @@
 [
     {
-        "value":  [
-                      {
-                          "Author":  "Soulweaver",
-                          "Name":  "Soulweaver",
-                          "InternalName":  "Soulweaver",
-                          "AssemblyVersion":  "0.5.44.0",
-                          "Description":  "Right-click a character or use the GPose button to open them in Blender with Soulweaver Studio.",
-                          "ApplicableVersion":  "any",
-                          "Tags":  [
-                                       "blender",
-                                       "gpose",
-                                       "animation",
-                                       "export"
-                                   ],
-                          "DalamudApiLevel":  15,
-                          "LoadRequiredState":  0,
-                          "LoadSync":  false,
-                          "CanUnloadAsync":  false,
-                          "LoadPriority":  0,
-                          "Punchline":  "Send characters to Blender in one click and pose them live.",
-                          "AcceptsFeedback":  true,
-                          "DownloadLinkInstall":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/main/plugins/Soulweaver/Soulweaver-0.5.44.0.zip",
-                          "DownloadLinkUpdate":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/main/plugins/Soulweaver/Soulweaver-0.5.44.0.zip",
-                          "RepoUrl":  "https://github.com/MekuMaki/Soulweaver",
-                          "IsHide":  false,
-                          "LastUpdate":  1797722945,
-                          "TestingAssemblyVersion":  "0.5.45.0",
-                          "DownloadLinkTesting":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/plugins/Soulweaver/Soulweaver-0.5.45.0.zip"
-                      }
-                  ],
-        "Count":  1
+        "Author":  "Soulweaver",
+        "Name":  "Soulweaver",
+        "InternalName":  "Soulweaver",
+        "AssemblyVersion":  "0.5.44.0",
+        "Description":  "Right-click a character or use the GPose button to open them in Blender with Soulweaver Studio.",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "blender",
+                     "gpose",
+                     "animation",
+                     "export"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "Send characters to Blender in one click and pose them live.",
+        "AcceptsFeedback":  true,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/main/plugins/Soulweaver/Soulweaver-0.5.44.0.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/main/plugins/Soulweaver/Soulweaver-0.5.44.0.zip",
+        "RepoUrl":  "https://github.com/MekuMaki/Soulweaver",
+        "IsHide":  false,
+        "LastUpdate":  1797722945,
+        "TestingAssemblyVersion":  "0.5.45.0",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/plugins/Soulweaver/Soulweaver-0.5.45.0.zip"
     }
 ]
