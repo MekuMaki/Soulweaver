@@ -22,7 +22,7 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/plugins/Soulweaver/Soulweaver-0.5.51.0.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/plugins/Soulweaver/Soulweaver-0.5.51.0.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/plugins/Soulweaver/Soulweaver-0.5.51.0.zip",
-        "RepoUrl":  "https://github.com/MekuMaki/Soulweaver",
+        "RepoUrl":  "https://github.com/MekuMaki/Soulweaver/tree/main",
         "IsHide":  false,
         "LastUpdate":  1797758019
     }
