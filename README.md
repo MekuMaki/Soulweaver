@@ -14,7 +14,7 @@ then pose and animate them live, in GPose and outside it.<br>
 
 <br>
 
-![Version](https://img.shields.io/badge/version-0.5.50.0-8a5cf6?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-0.5.51.0-8a5cf6?style=for-the-badge)
 ![Blender](https://img.shields.io/badge/Blender-5.2%2B-e87d0d?style=for-the-badge&logo=blender&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge)
 
