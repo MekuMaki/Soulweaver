@@ -24,7 +24,7 @@
         "RepoUrl":  "https://github.com/MekuMaki/Soulweaver/tree/main",
         "IsHide":  false,
         "LastUpdate":  1797916249,
-        "TestingAssemblyVersion":  "0.5.63.0",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/main/plugins/Soulweaver/Soulweaver-0.5.63.0.zip"
+        "TestingAssemblyVersion":  "0.5.64.0",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/MekuMaki/Soulweaver/dev/plugins/Soulweaver/Soulweaver-0.5.64.0.zip"
     }
 ]
